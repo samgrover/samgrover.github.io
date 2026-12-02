@@ -40,7 +40,7 @@
     content="A personal blog"
   />
   <meta name="author" content="samgrover.com" />
-  <link rel="preload stylesheet" as="style" href="https://samgrover.com/main.min.4eca5800ef8dbe15b91bd280103fada2dd634603cb755fa263e68dc7967e7eac.css" />
+  <link rel="preload stylesheet" as="style" href="https://samgrover.com/main.min.725fba8edc150ff4f1fe244a6e74cc053e55ee0dfc57ca556a52e002f778240f.css" />
 
   
   <link rel="preload" as="image" href="https://samgrover.com/theme.svg" />
@@ -254,6 +254,132 @@
 
 <article class="post post--flow">
   <div class="post-sheet">
+    <div class="post-heading"><h2 class="post-title"><a href="https://samgrover.com/2019/04/16/importing-foursquareswarm-history.html">Importing Foursquare/Swarm history into Day One</a></h2>
+    </div><section class="post-body"><p>I&rsquo;ve been journaling in <a href="https://dayoneapp.com">Day One</a> for some time now. I like it for a lot of reasons, and it&rsquo;s working out great. So far I&rsquo;ve been using it as a plain old journal, where you write what&rsquo;s on your mind. Recently, I decided that I wanted to get my digital history into it as well. One of the first things that came to mind was my <a href="https://foursquare.com">Foursquare/Swarm</a> checkin history which goes back to 2009. I decided to start there.</p>
+<p>I exported all my data and wrote a script in Python to extract what I needed from it to make journal entries. The two relevant files were <code>checkins.json</code> and <code>photos.json</code>. You can <a href="https://gist.github.com/samgrover/26939e0b68a26b7fe03a7a4bd37bdcf6">get my script on Github by selecting here</a> if you&rsquo;d like to use it, or dig into it. It should also appear embedded at the end of this post. First the script pre-processes the data to get all the photos attached to checkins. Then it goes over the checkin history to extract most of what I want, but since the exported data doesn&rsquo;t include venue coordinates, it has to do a little more.</p>
+<p>It makes calls to the <a href="https://developer.foursquare.com/docs">Foursquare API</a> to fetch the venue coordinates for each checkin. Then it puts everything together and makes the actual entry using Day One&rsquo;s <a href="https://dayoneapp.com/support/CLI">command line utility</a>. I had several thousand entries but the free plan for the API has a daily limit of 500 calls, so I manually ran it a few times over the course of a couple of weeks until they&rsquo;d all been imported. I could&rsquo;ve automated that but I wasn&rsquo;t keen on spending the time on that.</p>
+<p>Day One does allow one to link it to <a href="https://help.dayoneapp.com/tips-and-tutorials/using-ifttt-with-day-one">IFTTT</a> so that all <em>new</em> checkins get logged automatically, and I enabled that a while back, but I&rsquo;ve not been happy with that integration. Now that I&rsquo;m familiar with the flow of data, I plan to create new entries every couple of months or so, perhaps with a new script that works entirely with the API.</p>
+<p>I&rsquo;d love to hear if you have automated any journaling as I&rsquo;m keen to explore other ways of doing so myself.</p>
+<script src="https://gist.github.com/samgrover/26939e0b68a26b7fe03a7a4bd37bdcf6.js"></script>
+</section>
+
+    <footer class="post-meta">
+      <a class="post-meta-line" href="https://samgrover.com/2019/04/16/importing-foursquareswarm-history.html">
+        <span class="post-meta-label">Published on</span>
+        <time class="post-meta-date" datetime="2019-04-16T19:38:57-07:00"
+          >Apr 16, 2019</time
+        >
+      </a>
+    </footer></div>
+</article>
+
+<article class="post post--flow">
+  <div class="post-sheet">
+    <div class="post-heading"><h2 class="post-title"><a href="https://samgrover.com/2019/04/14/initial-experience-with.html">Initial experience with Setapp</a></h2>
+    </div><section class="post-body"><p>I signed up for <a href="https://go.setapp.com/invite/v6jr3hc8">Setapp</a> for a free trial week. Setapp is an app subscription service for macOS where you sign up for $10 a month to gain full access to a catalog of over 100 apps.</p>
+<p>This is not a review of Setapp, but rather my initial experience with it after having heard about it a few times on the <a href="https://www.relay.fm/mpu/">Mac Power Users</a> podcast. Many of apps in the Setapp catalog are well known and as such I was already aware of them. But there are several that are new to me.</p>
+<p>Apps that I found myself using often during the trial:</p>
+<ul>
+<li>Marked</li>
+<li>Mindnode</li>
+<li>Flume</li>
+<li>Timing</li>
+<li>iStat Menus</li>
+</ul>
+<p>Apps I installed and use occasionally and would expect to use occasionally in the future:</p>
+<ul>
+<li>WiFi Explorer</li>
+<li>World Clock Pro</li>
+</ul>
+<p>Apps I tried but then uninstalled after using just one or two times:</p>
+<ul>
+<li>CleanMyMac X</li>
+<li>IconJar</li>
+<li>Luminar Flex</li>
+</ul>
+<p>Apps that are included in Setapp but which I&rsquo;ve previously bought individually and use anyway:</p>
+<ul>
+<li>Screens</li>
+<li>Paw</li>
+<li>Sip</li>
+</ul>
+<p>So with a very rough mental calculation I think the math would work out alright. Of course the main hook/promise of Setapp is the <em>potential</em> of all the other apps. Many may not be relevant today but may become relevant tomorrow. Their <a href="https://support.setapp.com/hc/en-us/articles/115000890969-Setapp-applications">stated goal</a>:</p>
+<blockquote>
+<p>We have 100+ apps in the stack and are steadily adding more of them to cover all of your main needs. Eventually, Setapp is to deliver about 300 Mac apps, all per a single $9.99 fee (+ taxes).</p>
+</blockquote>
+<p>I have already identified some apps that I plan to use soon but just didn&rsquo;t have a chance to use during the trial period. I&rsquo;ve now subscribed for one month, and if it still seems useful after that, I will likely switch to the annual plan for 10% off.</p>
+<p>If you would like to try out Setapp, <a href="https://go.setapp.com/invite/v6jr3hc8">select here to use my referral code</a>.</p>
+</section>
+
+    <footer class="post-meta">
+      <a class="post-meta-line" href="https://samgrover.com/2019/04/14/initial-experience-with.html">
+        <span class="post-meta-label">Published on</span>
+        <time class="post-meta-date" datetime="2019-04-14T12:16:31-07:00"
+          >Apr 14, 2019</time
+        >
+      </a>
+    </footer></div>
+</article>
+
+<article class="post post--spread">
+  <div class="post-sheet">
+    <section class="post-body"><p>It’s that time of the biennial.</p>
+<figure>
+  <a href="https://live.staticflickr.com/65535/54552024001_835b195375_h.jpg"><img src="https://live.staticflickr.com/65535/54552024001_835b195375_h.jpg" alt=""></a>
+  
+</figure>
+
+</section>
+
+    <footer class="post-meta">
+      <a class="post-meta-line" href="https://samgrover.com/2019/04/12/its-that-time.html">
+        <span class="post-meta-label">Published on</span>
+        <time class="post-meta-date" datetime="2019-04-12T06:41:59-07:00"
+          >Apr 12, 2019</time
+        >
+      </a>
+    </footer></div>
+</article>
+
+<article class="post post--spread">
+  <div class="post-sheet">
+    <section class="post-body"><p>When rain gave way to the setting Sun,<br>
+briefly the other day</p>
+<p>😍</p>
+<figure>
+  <a href="https://live.staticflickr.com/65535/54550528229_a80e8ea830_h.jpg"><img src="https://live.staticflickr.com/65535/54550528229_a80e8ea830_h.jpg" alt=""></a>
+  
+</figure>
+
+</section>
+
+    <footer class="post-meta">
+      <a class="post-meta-line" href="https://samgrover.com/2019/04/11/when-rain-gave.html">
+        <span class="post-meta-label">Published on</span>
+        <time class="post-meta-date" datetime="2019-04-11T19:42:46-07:00"
+          >Apr 11, 2019</time
+        >
+      </a>
+    </footer></div>
+</article>
+
+<article class="post post--flow">
+  <div class="post-sheet">
+    <section class="post-body"><p>I went down memory lane and discovered that Federico Viticci reviewed my first and only indie iOS app way back in the day 😊 <a href="https://www.macstories.net/news/tweeple-tap-iphone-game-to-recognize-people-by-their-tweets/">www.macstories.net/news/twee&hellip;</a></p>
+</section>
+
+    <footer class="post-meta">
+      <a class="post-meta-line" href="https://samgrover.com/2019/04/09/204819.html">
+        <span class="post-meta-label">Published on</span>
+        <time class="post-meta-date" datetime="2019-04-09T20:48:19-07:00"
+          >Apr 9, 2019</time
+        >
+      </a>
+    </footer></div>
+</article>
+
+<article class="post post--flow">
+  <div class="post-sheet">
     <div class="post-heading"><h2 class="post-title"><a href="https://samgrover.com/2019/04/09/hiking-at-angels.html">Hiking at Angel&#39;s Rest</a></h2>
     </div><section class="post-body"><figure>
   <a href="https://live.staticflickr.com/65535/54550541609_a9623912ae_h.jpg"><img src="https://live.staticflickr.com/65535/54550541609_a9623912ae_h.jpg" alt=""></a>
@@ -417,101 +543,6 @@ Time (including breaks): 3h 5m</p>
         <span class="post-meta-label">Published on</span>
         <time class="post-meta-date" datetime="2019-03-30T11:39:41-07:00"
           >Mar 30, 2019</time
-        >
-      </a>
-    </footer></div>
-</article>
-
-<article class="post post--flow">
-  <div class="post-sheet">
-    <section class="post-body"><p>It boggles my mind that the Activity app on the Apple Watch shows percentage completed for the rings, but the one on the phone does not ¯_(ツ)_/¯</p>
-</section>
-
-    <footer class="post-meta">
-      <a class="post-meta-line" href="https://samgrover.com/2019/03/28/it-boggles-my.html">
-        <span class="post-meta-label">Published on</span>
-        <time class="post-meta-date" datetime="2019-03-28T19:16:34-07:00"
-          >Mar 28, 2019</time
-        >
-      </a>
-    </footer></div>
-</article>
-
-<article class="post post--flow">
-  <div class="post-sheet">
-    <section class="post-body"><p>It took five months of hard work, with zero support from Jenni, but I finally finished all the leftover candy from Halloween.</p>
-</section>
-
-    <footer class="post-meta">
-      <a class="post-meta-line" href="https://samgrover.com/2019/03/27/it-took-five.html">
-        <span class="post-meta-label">Published on</span>
-        <time class="post-meta-date" datetime="2019-03-27T13:59:34-07:00"
-          >Mar 27, 2019</time
-        >
-      </a>
-    </footer></div>
-</article>
-
-<article class="post post--spread">
-  <div class="post-sheet">
-    <section class="post-body"><p>Ha ha ha! This is awesome: <a href="https://twitter.com/JoannaStern/status/1110916478130364416">twitter.com/JoannaSte&hellip;</a></p>
-<figure>
-  <a href="https://live.staticflickr.com/65535/54549437357_ae2e3544de_h.jpg"><img src="https://live.staticflickr.com/65535/54549437357_ae2e3544de_h.jpg" alt=""></a>
-  
-</figure>
-
-</section>
-
-    <footer class="post-meta">
-      <a class="post-meta-line" href="https://samgrover.com/2019/03/27/ha-ha-ha.html">
-        <span class="post-meta-label">Published on</span>
-        <time class="post-meta-date" datetime="2019-03-27T13:52:57-07:00"
-          >Mar 27, 2019</time
-        >
-      </a>
-    </footer></div>
-</article>
-
-<article class="post post--flow">
-  <div class="post-sheet">
-    <section class="post-body"><p>Friends who live in Oregon, please consider sending an email to the legislature today in support of sexual assault survivors. Takes two minutes with the info in this thread: <a href="https://twitter.com/MaryNumair/status/1110256861159145472">twitter.com/MaryNumai&hellip;</a></p>
-</section>
-
-    <footer class="post-meta">
-      <a class="post-meta-line" href="https://samgrover.com/2019/03/26/friends-who-live.html">
-        <span class="post-meta-label">Published on</span>
-        <time class="post-meta-date" datetime="2019-03-26T07:33:19-07:00"
-          >Mar 26, 2019</time
-        >
-      </a>
-    </footer></div>
-</article>
-
-<article class="post post--flow">
-  <div class="post-sheet">
-    <div class="post-heading"><h2 class="post-title"><a href="https://samgrover.com/2019/03/25/a-tabletop-shelfbox.html">A tabletop shelf/box for the kitchen</a></h2>
-    </div><section class="post-body"><figure>
-  <a href="https://live.staticflickr.com/65535/54550556973_c526fb8eaf_h.jpg"><img src="https://live.staticflickr.com/65535/54550556973_c526fb8eaf_h.jpg" alt="Tabletop shelf/box"></a>
-  
-</figure>
-
-<p>Jenni wanted a shelf in the kitchen to organize things a little better and I wanted to make different kinds of boxes. That&rsquo;s how this came to be.</p>
-<p>I&rsquo;m a beginner woodworker and always on the lookout for new projects that I can use as an excuse to learn new skills, and let&rsquo;s be honest, to buy new tools. For this project I ended up buying a new blade for my table saw. One that has teeth with flat tips to make a flat cut, so that the finger joints fit snugly.</p>
-<p>I also made a new tool, or as they call it in woodworking, a jig. I made a crosscut sled for my table saw, and that was very useful in making the 232 cuts for the finger joints on this box. That required some patience since you have to set things up correctly, make sure the sides are properly aligned, and not make adjustments until you&rsquo;ve made all the cuts. I used some scraps to make a few joints, and messed that up a bit, but that led to this working out fine. Although at one point I dropped one of the sides and broke a couple of the end finger joints on it. I made sure they were on the back when I put it all together. 😉</p>
-<figure>
-  <a href="https://live.staticflickr.com/65535/54550323976_1b9afcffd2_h.jpg"><img src="https://live.staticflickr.com/65535/54550323976_1b9afcffd2_h.jpg" alt="Finger joint detail"></a>
-  
-</figure>
-
-<p>Jenni picked the interior color. The paint company called it Salmon. I constructed the whole box before applying paint, so that step was a little awkward, but it turned out alright. Lesson learned, <em>I think</em>.  We decided to keep the plywood edges showing, so I ended up finishing those, and the exterior, with some clear satin polyurethane. Oh, the material was baltic birch plywood, which as you can see has a lot of layers.</p>
-<p>Many parts of this were great learning experiences. Not all joints came out equally well but they were acceptable. Making the crosscut sled took longer than making this box but it was totally worth it. I&rsquo;d been wanting to make one for a while and I look forward to using it for many projects to come.</p>
-</section>
-
-    <footer class="post-meta">
-      <a class="post-meta-line" href="https://samgrover.com/2019/03/25/a-tabletop-shelfbox.html">
-        <span class="post-meta-label">Published on</span>
-        <time class="post-meta-date" datetime="2019-03-25T19:01:00-07:00"
-          >Mar 25, 2019</time
         >
       </a>
     </footer></div>

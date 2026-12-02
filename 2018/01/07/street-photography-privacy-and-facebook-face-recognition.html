@@ -1,0 +1,310 @@
+<!doctype html>
+
+
+
+
+
+
+
+
+
+
+
+<html
+  class="not-ready lg:text-base"
+  style="--bg-light:#f8f9fa; --bg-dark:#1c1e21; --text-light:#212529; --text-dark:#e9ecef; --accent:#6c757d; --accent-dark:#6c757d; --bg:#f8f9fa; --text:#212529;"
+  lang="en-us"
+  dir="ltr"
+><head>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..700&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..700&display=swap" rel="stylesheet">
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, shrink-to-fit=no"
+  />
+
+  
+  <title>Street Photography, Privacy, and Facebook Face Recognition - samgrover.com</title>
+
+  
+  <meta name="theme-color" />
+
+  <meta name="description" content="
+  
+  
+
+
+Last month I saw a post titled, &ldquo;Managing Your Identity on Facebook with Face Recognition Technology&rdquo; from Facebook. The post goes into some details about how Facebook will recognize people&rsquo;s faces in photos uploaded to their system and notify them.
+The notification only happens in the case when the person in the photo (let&rsquo;s call them the subject) is part of the audience for that photo. To illustrate this, let&rsquo;s look at a few scenarios:" />
+  <meta name="author" content="samgrover.com" />
+  <link rel="preload stylesheet" as="style" href="https://samgrover.com/main.min.725fba8edc150ff4f1fe244a6e74cc053e55ee0dfc57ca556a52e002f778240f.css" />
+
+  
+  <link rel="preload" as="image" href="https://samgrover.com/theme.svg" />
+
+  
+
+  <link rel="preload" as="image" href="https://samgrover.com/rss.svg" />
+
+  <script
+    defer
+    src="https://samgrover.com/highlight.min.js"
+    onload="hljs.initHighlightingOnLoad();"
+  ></script>
+
+  
+  
+  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="apple-mobile-web-app-title" content="samgrover.com">
+
+  <meta name="generator" content="Hugo 0.168.0">
+  <script>
+    document.addEventListener('load', (event) => {
+      const image = event.target;
+      if (image.tagName !== 'IMG' || !image.closest('.post-body')) return;
+      const holder = image.closest('figure, p');
+      if (!holder) return;
+      holder.style.setProperty('--ar', (image.naturalWidth / image.naturalHeight).toFixed(4));
+      holder.style.setProperty('--native-width', `${image.naturalWidth}px`);
+      schedulePhotoRowLimit();
+    }, true);
+
+    
+    
+    
+    function limitPhotoRows() {
+      const limit = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--photos-per-row'), 10);
+      document.querySelectorAll('.photo-row-break').forEach((rowBreak) => rowBreak.remove());
+      document.querySelectorAll('.post-body').forEach((body) => {
+        let rowTop = null;
+        let photosInRow = 0;
+        body.querySelectorAll(':scope > :is(figure, .post-photo)').forEach((photo) => {
+          if (photo.offsetTop !== rowTop) {
+            rowTop = photo.offsetTop;
+            photosInRow = 0;
+          }
+          photosInRow += 1;
+          if (photosInRow > limit) {
+            const rowBreak = document.createElement('span');
+            rowBreak.className = 'photo-row-break';
+            photo.before(rowBreak);
+            rowTop = photo.offsetTop;
+            photosInRow = 1;
+          }
+        });
+      });
+    }
+
+    
+    let photoRowLimitPending = false;
+    function schedulePhotoRowLimit() {
+      if (photoRowLimitPending) return;
+      photoRowLimitPending = true;
+      requestAnimationFrame(() => {
+        photoRowLimitPending = false;
+        limitPhotoRows();
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', schedulePhotoRowLimit);
+    window.addEventListener('resize', schedulePhotoRowLimit);
+  </script>
+
+  
+	<meta itemprop="name" content="Street Photography, Privacy, and Facebook Face Recognition">
+	<meta itemprop="description" content="Last month I saw a post titled, “Managing Your Identity on Facebook with Face Recognition Technology” from Facebook. The post goes into some details about how Facebook will recognize people’s faces in photos uploaded to their system and notify them.
+The notification only happens in the case when the person in the photo (let’s call them the subject) is part of the audience for that photo. To illustrate this, let’s look at a few scenarios:">
+	<meta itemprop="datePublished" content="2018-01-07T17:46:33-08:00">
+	<meta itemprop="dateModified" content="2018-01-07T17:46:33-08:00">
+	<meta itemprop="wordCount" content="554">
+	<meta itemprop="image" content="https://live.staticflickr.com/1568/24263091245_76ccd279e6_h.jpg"><meta property="og:url" content="https://samgrover.com/2018/01/07/street-photography-privacy-and-facebook-face-recognition.html">
+	<meta property="og:site_name" content="samgrover.com">
+	<meta property="og:title" content="Street Photography, Privacy, and Facebook Face Recognition">
+	<meta property="og:description" content="Last month I saw a post titled, “Managing Your Identity on Facebook with Face Recognition Technology” from Facebook. The post goes into some details about how Facebook will recognize people’s faces in photos uploaded to their system and notify them.
+The notification only happens in the case when the person in the photo (let’s call them the subject) is part of the audience for that photo. To illustrate this, let’s look at a few scenarios:">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2018-01-07T17:46:33-08:00">
+		<meta property="article:modified_time" content="2018-01-07T17:46:33-08:00">
+		<meta property="og:image" content="https://live.staticflickr.com/1568/24263091245_76ccd279e6_h.jpg">
+
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:image" content="https://live.staticflickr.com/1568/24263091245_76ccd279e6_h.jpg">
+	<meta name="twitter:title" content="Street Photography, Privacy, and Facebook Face Recognition">
+	<meta name="twitter:description" content="Last month I saw a post titled, “Managing Your Identity on Facebook with Face Recognition Technology” from Facebook. The post goes into some details about how Facebook will recognize people’s faces in photos uploaded to their system and notify them.
+The notification only happens in the case when the person in the photo (let’s call them the subject) is part of the audience for that photo. To illustrate this, let’s look at a few scenarios:">
+
+  <link rel="me" href="https://xoxo.zone/@sam" />
+  <link rel="me" href="https://samgrover.studio" />
+  <link rel="me" href="https://bsky.app/profile/samgrover.bsky.social" />
+
+  
+  <link rel="canonical" href="https://samgrover.com/2018/01/07/street-photography-privacy-and-facebook-face-recognition.html" />
+</head>
+<body
+    class="bg-(--bg) antialiased duration-200 ease-out [-webkit-tap-highlight-color:transparent]"
+  >
+    <style>
+       
+      article, article *, .prose, .prose *, main p, main p * {
+        color: var(--text-light) !important;
+      }
+       
+      .site-header, .site-header *, .site-footer, .site-footer * {
+        color: var(--ui-ink) !important;
+      }
+      body::before {
+        content: '';
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        background-color: transparent;
+        pointer-events: none;
+      }
+       
+      html.dark article, html.dark article *, html.dark .prose, html.dark .prose *, html.dark main p, html.dark main p * {
+        color: var(--text-dark) !important;
+      }
+       
+      html.dark .site-header, html.dark .site-header *, html.dark .site-footer, html.dark .site-footer * {
+        color: var(--ui-ink) !important;
+      }
+      html.dark body::before {
+        background-color: color-mix(in srgb, var(--bg-dark) 85%, transparent);
+      }
+       
+      article figure a, section figure a {
+        display: block !important;
+        line-height: 0 !important;
+      }
+      article figure img, section figure img {
+        margin-top: 0 !important;
+        margin-bottom: 0 !important;
+      }
+      article figure figcaption, section figure figcaption {
+        font-family: var(--font-display) !important;
+        font-size: var(--text-small) !important;
+        font-style: normal !important;
+        opacity: 0.8 !important;
+        margin-top: 0.4rem !important;
+        text-align: left !important;
+      }
+       
+      .btn {
+        background-color: var(--text-light) !important;
+        color: var(--bg-light) !important;
+      }
+      html.dark .btn {
+        background-color: var(--text-dark) !important;
+        color: var(--bg-dark) !important;
+      }
+    </style><header class="site-header">
+  <a class="site-name" href="https://samgrover.com/">samgrover.com</a><nav class="site-nav" aria-label="Main"><a href="/about/">About</a><a href="/topics/">Topics</a><a href="/archive/">Archive</a></nav>
+
+  <div class="site-tools">
+    <a class="site-search" href="https://samgrover.com/search/" aria-label="Search">
+      <img src="https://samgrover.com/search.svg" alt="" />
+    </a>
+    <button
+      class="btn-dark [background:url(./theme.svg)_left_center/cover_no-repeat] dark:invert"
+      type="button"
+      aria-label="Switch between light and dark"
+    ></button><a class="site-feed" href="https://samgrover.com/index.xml" rel="alternate" aria-label="RSS feed">
+      <img src="https://samgrover.com/rss.svg" alt="" />
+    </a></div>
+
+  <script>
+    
+    const htmlClass = document.documentElement.classList;
+    setTimeout(() => {
+      htmlClass.remove('not-ready');
+    }, 10);
+
+    
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    const lightBg = '#f8f9fa'.replace(/"/g, '');
+    const darkBg = '#1c1e21'.replace(/"/g, '');
+    const setDark = (isDark) => {
+      metaTheme.setAttribute('content', isDark ? darkBg : lightBg);
+      htmlClass[isDark ? 'add' : 'remove']('dark');
+      localStorage.setItem('dark', isDark);
+    };
+
+    
+    const darkScheme = window.matchMedia('(prefers-color-scheme: dark)');
+    let isDarkMode;
+    if (htmlClass.contains('dark')) {
+      isDarkMode = true;
+    } else {
+      const darkVal = localStorage.getItem('dark');
+      isDarkMode = darkVal ? darkVal === 'true' : darkScheme.matches;
+    }
+    
+    setDark(isDarkMode);
+
+    
+    darkScheme.addEventListener('change', (event) => {
+      setDark(event.matches);
+    });
+
+    
+    const btnDark = document.querySelector('.btn-dark');
+    btnDark.addEventListener('click', () => {
+      setDark(localStorage.getItem('dark') !== 'true');
+    });
+  </script>
+</header>
+<main class="site-main prose prose-neutral dark:prose-invert relative"><article class="post post--flow">
+  <div class="post-sheet"><div class="post-heading">
+    <h1 class="post-title">Street Photography, Privacy, and Facebook Face Recognition</h1>
+  </div><section class="post-body"><figure>
+  <a href="https://live.staticflickr.com/1568/24263091245_76ccd279e6_h.jpg"><img src="https://live.staticflickr.com/1568/24263091245_76ccd279e6_h.jpg" alt="Two women with vibrant red and green hair walk side-by-side wearing black clothing."></a>
+  
+</figure>
+
+<p>Last month I saw a post titled, &ldquo;<a href="https://newsroom.fb.com/news/2017/12/managing-your-identity-on-facebook-with-face-recognition-technology/">Managing Your Identity on Facebook with Face Recognition Technology</a>&rdquo; from Facebook. The post goes into some details about how Facebook will recognize people&rsquo;s faces in photos uploaded to their system and notify them.</p>
+<p>The notification only happens in the case when the person in the photo (let&rsquo;s call them the subject) is part of the audience for that photo. To illustrate this, let&rsquo;s look at a few scenarios:</p>
+<ul>
+<li>The photographer is a &ldquo;friend&rdquo; and uploads with privacy setting set to &ldquo;Friends&rdquo;. The subject is notified. e.g. Photos from a party.</li>
+<li>The photographer is a &ldquo;friend&rdquo; and uploads the photo into a private group that doesn&rsquo;t include the subject. The subject will not be notified. e.g. Photos from an event uploaded to a private group of event organizers and staff.</li>
+<li>The photographer is unknown to the subject. Photo is uploaded to their newsfeed or photography page with privacy setting set to public. The subject will be notified e.g. Photos taken on a public square, or a public park.</li>
+<li>The photographer is unknown to the subject. Photo is taken on a public square, or a public park. It is printed and displayed at a museum. A third party takes a photo of that print and uploads it to their Facebook newsfeed with privacy setting set to public.</li>
+</ul>
+<p>There are several other permutations but let&rsquo;s just consider the last two, which are most relevant here. Those are two scenarios of street photographers sharing their work. Street photography is as old as photography itself and has gained widespread adoption in the digital age due to its nature. As an avid street photographer, and a person who works in technology, I was concerned that this would be coming someday. This post talks about Facebook in reference to their blog post, but this is relevant for any social network.</p>
+<p>My main concern is regarding the expectation of the subject when they become aware that someone has posted a photo of them. Perhaps they like it and share with friends and move on. For example, I took the photo above in Portland. About a year or so later I came across the woman with the green hair at an event and showed it to her on my phone. She really liked at and if I recall I ended up sending her a copy. That was a great experience all around.</p>
+<p>But what happens when the subject dislikes the photo? Perhaps they have the means and let it be known to the photographer, who may then ignore them, or may remove the photo. This could get very tricky in that last scenario. Maybe the subject is offended and decides to take legal action. There are precedents. The most famous one I can recall was of a man in New York that sued the photographer. The court ruled in favor of the photographer since US law has wide leeway for photos taken in public places that have no expectation of privacy. More details in <a href="http://www.nytimes.com/2006/03/17/arts/street-photography-a-right-or-invasion.html">this article</a>.</p>
+<p>What’s most interesting is that at Facebook scale there are a lot more chances of such interactions happening. How people feel about it, how it is expressed over time, and how expectations evolve will likely have a significant impact on street photography as an artistic medium.</p>
+<p>What do you think?</p>
+</section>
+
+  <footer class="post-meta">
+    <div class="post-meta-line">
+      <span class="post-meta-label">Published on</span>
+      <time class="post-meta-date" datetime="2018-01-07T17:46:33-08:00"
+        >Jan 7, 2018</time
+      ></div>
+  </footer></div>
+
+  <nav
+    class="post-nav flex overflow-hidden rounded-xl bg-black/[3%] text-lg leading-[1.2]! *:flex *:w-1/2 *:items-center *:p-5 *:font-medium *:no-underline dark:bg-white/[8%] [&>*:hover]:bg-black/[2%] dark:[&>*:hover]:bg-white/[3%]"
+  ><a class="ltr:pr-3 rtl:pl-3" href="https://samgrover.com/2018/01/14/out-and-about-1.html"
+      ><span class="ltr:mr-1.5 rtl:ml-1.5">←</span><span>Out And About 1</span></a
+    ><a
+      class="justify-end pl-3 ltr:ml-auto rtl:mr-auto"
+      href="https://samgrover.com/2018/01/05/jenni-by-our.html"
+      ><span>Jan 5, 2018</span><span class="ltr:ml-1.5 rtl:mr-1.5">→</span></a
+    ></nav></article></main><footer class="site-footer">
+  <div>© 2004-2026 samgrover.com</div>
+</footer>
+</body>
+</html>
